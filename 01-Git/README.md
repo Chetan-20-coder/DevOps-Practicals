@@ -17,3 +17,6 @@ Screenshots of installation and execution are saved in the screenshots folder.
 
 ## Result
 Git installation and basic version control operations were performed successfully.
+
+
+Jenkins automatic build trigger testing.
