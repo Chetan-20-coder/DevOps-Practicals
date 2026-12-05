@@ -1,0 +1,26 @@
+1. Check Git version
+git --version
+
+2. Configure username
+git config --global user.name "Your Name"
+
+3. Configure email
+git config --global user.email "your-email@example.com"
+
+4. Initialize repository
+git init
+
+5. Check repository status
+git status
+
+6. Add files
+git add .
+
+7. Commit files
+git commit -m "First commit"
+
+8. View commit history
+git log
+
+9. View branches
+git branch
