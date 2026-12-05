@@ -1,0 +1,38 @@
+1. Check Java version
+java -version
+javac -version
+
+2. Set Java 25 for current PowerShell session
+$env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"
+$env:Path = "$env:JAVA_HOME\bin;$env:Path"
+
+3. Open Jenkins
+http://localhost:8080
+
+4. Retrieve initial Jenkins password
+Get-Content "C:\ProgramData\Jenkins\.jenkins\secrets\initialAdminPassword"
+
+5. Git repository URL
+https://github.com/Chetan-20-coder/DevOps-Practicals.git
+
+6. Jenkins branch specifier
+*/main
+
+7. Freestyle Job build commands
+echo Hello! My first Jenkins build is successful.
+echo I am learning DevOps.
+
+8. Check Git status
+git status
+
+9. Stage changes
+git add README.md
+
+10. Commit changes
+git commit -m "Test Jenkins automatic build trigger"
+
+11. Push changes to GitHub
+git push origin main
+
+12. Poll SCM schedule
+H/5 * * * *
