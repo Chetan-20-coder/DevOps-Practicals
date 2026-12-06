@@ -1,0 +1,50 @@
+JAVA AND MAVEN VERIFICATION
+
+java -version
+javac -version
+mvn -version
+
+CREATE MAVEN PROJECT
+
+mvn archetype:generate "-DgroupId=com.example" "-DartifactId=hello-maven" "-DarchetypeArtifactId=maven-archetype-quickstart" "-DinteractiveMode=false"
+
+MOVE INTO PROJECT
+
+cd hello-maven
+
+MAVEN BUILD COMMANDS
+
+mvn validate
+mvn compile
+mvn test
+mvn package
+
+CHECK GENERATED JAR
+
+dir .\target
+
+CLEAN AND INSTALL
+
+mvn clean
+mvn clean install
+
+CHECK INSTALLED MAVEN PACKAGE
+
+dir "$env:USERPROFILE\.m2\repository\com\example\hello-maven\1.0-SNAPSHOT"
+
+JENKINS
+
+Jenkins URL:
+http://localhost:8080
+
+Jenkins Job:
+Maven-Build-Job
+
+Jenkins Build Command:
+
+cd /d "%WORKSPACE%\03-Mavan-Gradle\hello-maven"
+
+set "JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot"
+set "PATH=%JAVA_HOME%\bin;%PATH%"
+
+call "C:\Tool_New\apache-maven-3.9.16\bin\mvn.cmd" clean install
